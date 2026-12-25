@@ -1,23 +1,26 @@
 #### Hi, I'm Gaurav Kumar Puri 👋
 
-**Site Technician (MAFI) @ Tata Advanced Systems Limited (TASL)** | **B.Tech CSE '28 (IKGPTU)** | **Certified Ethical Hacker (CEHv13)** 
+**Site Technician (MAFI) @ Tata Advanced Systems Limited (TASL)** | **B.Tech Computer Science & Engineering — pursuing (IKGPTU, 2028)**
 
-I bridge mission-critical hardware and networking infrastructure with practical **AI, Cybersecurity, and Python automation**. 
+I work across **systems, infrastructure and intelligent technology**, combining hands-on technical operations and troubleshooting with ongoing development in Linux, networking, cybersecurity, Python and AI.
 
-#### 🔧 Core Focus & Tech Stack
+#### 🔧 Focus Areas
 
-* **Systems & Infrastructure:** Linux (Ubuntu/Debian), TCP/IP Networking, Virtualization, Layer-by-Layer Fault Isolation
-* **Cybersecurity:** Vulnerability Assessment, File Integrity Monitoring, Network Auditing (CEHv13, Cisco Certified)
-* **AI & Development:** Python, Bash/Batch Scripting, Local LLMs (Ollama), Modular AI Workflows
+- **Systems & Infrastructure:** Linux, Windows, TCP/IP networking, virtualization, system troubleshooting and technical operations
+- **Cybersecurity:** Security fundamentals, defensive auditing, file integrity monitoring and authorized network testing
+- **AI & Development:** Python, local LLM workflows with Ollama, FastAPI and modular AI projects
 
 #### 🚀 Featured Projects
 
-* **[GEAI (General Effective Artificial Intelligence)](https://github.com/purigauravkumar/GEAI-General-Effective-Artificial-Intelligence):** Modular Python AI ecosystem integrating multi-provider LLMs and workflow automation.
-* **[CrimsonEye Audit Tool](https://github.com/purigauravkumar/CrimsonEye-Audit-Tool):** Python-based security auditing utility for file integrity monitoring (FIM) and TCP port scanning.
-* **[TrainingTrack](https://github.com/purigauravkumar/TrainingTrack):** Python tracking and management utility.
-* **[Personal Portfolio](https://purigauravkumar.github.io/Portfolio/):** Live web portfolio showcasing projects, certifications, and experience.
+- **[GEAI — General Effective Artificial Intelligence](https://github.com/purigauravkumar/GEAI-General-Effective-Artificial-Intelligence):** Experimental local-first AI workspace with Ollama, persistent memory, project workspaces, web crawling and a searchable knowledge index.
+- **[TrainingTrack](https://github.com/purigauravkumar/TrainingTrack):** Flask and SQLite task-management application with authentication, CSRF protection, rate limiting, automated tests and GitHub Actions.
+- **[CrimsonEye Audit Tool](https://github.com/purigauravkumar/CrimsonEye-Audit-Tool):** Python defensive auditing utility combining SHA-256 file integrity monitoring and TCP connect port scanning.
+- **[Personal Portfolio](https://purigauravkumar.github.io/Portfolio/):** Portfolio of projects, technical interests, education and professional experience.
 
-#### 🌐 Connect With Me
+#### 🌐 Connect
 
-* **LinkedIn:** [linkedin.com/in/purigauravkumar](https://www.linkedin.com/in/purigauravkumar)
-* **Portfolio:** [purigauravkumar.github.io/Portfolio](https://purigauravkumar.github.io/Portfolio/)
+- **LinkedIn:** [linkedin.com/in/purigauravkumar](https://www.linkedin.com/in/purigauravkumar)
+- **Portfolio:** [purigauravkumar.github.io/Portfolio](https://purigauravkumar.github.io/Portfolio/)
+
+---
+*Learning through implementation, documenting evidence and improving systems one step at a time.*
